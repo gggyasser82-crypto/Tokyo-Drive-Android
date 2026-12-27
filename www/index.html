@@ -1,0 +1,21 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>Tokyo Drive</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover">
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#0b1020;color:#fff;font:700 15px system-ui;touch-action:none;user-select:none;-webkit-user-select:none}canvas{position:fixed;inset:0}
+#h{position:fixed;top:8px;left:0;right:0;text-align:center;text-shadow:0 1px 4px #000;pointer-events:none}
+button,select{font:inherit;color:#fff;background:#111a33cc;border:2px solid #ff4f81;border-radius:12px;padding:8px}
+.c{position:fixed;width:70px;height:70px;border-radius:50%;font-size:22px;touch-action:none}
+#o{position:fixed;top:8px;right:8px;z-index:3}#m{position:fixed;inset:0;z-index:2;background:linear-gradient(160deg,#1b1145ee,#050a18f5);display:none;overflow:auto;padding:56px 24px}
+#m label{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:420px;margin:0 auto 12px}#m h1{text-align:center;margin:0 0 16px;color:#ff4f81}#m select,#m input,#m label button{width:55%}</style></head><body>
+<div id="h">بيحمّل…</div><button id="o">⚙ الإعدادات</button>
+<div id="m"><h1>Tokyo Drive</h1>
+<label>العربية<select id="car"></select></label>
+<label>الطقس<select id="wx"><option value="0">صحو</option><option value="1">مطر</option><option value="2">عاصفة وبرق</option><option value="3">ضباب</option><option value="4">ليل</option></select></label>
+<label>الجودة<select id="q"><option value="0">منخفضة</option><option value="1">متوسطة</option><option value="2">عالية</option></select></label>
+<label>حجم العربية<input id="cs" type="range" min=".4" max="2" step=".1"></label>
+<label>حجم الأزرار<input id="bs" type="range" min=".7" max="1.6" step=".1"></label>
+<label>أماكن الأزرار<button id="ed">حرّكها</button></label>
+<label>وش العربية<button id="fl">لفّها</button></label>
+<label>لو علقت<button id="rs">ارجع للبداية</button></label></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script src="data/list.js"></script><script src="game.js"></script></body></html>

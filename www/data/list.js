@@ -1,0 +1,1 @@
+const LIST={"files": {"city": 11, "car0": 2, "car1": 5, "car2": 4, "car3": 2, "car4": 3, "car5": 1}, "cars": ["car0", "car1", "car2", "car3", "car4", "car5"], "names": ["Concept 001", "Concept 003", "Concept 006", "Concept 037", "Future car", "Mustang"]}

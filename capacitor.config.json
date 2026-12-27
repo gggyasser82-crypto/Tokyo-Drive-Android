@@ -1,0 +1,9 @@
+{
+  "appId": "com.tokyodrive.game",
+  "appName": "Tokyo Drive",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": false
+  }
+}
